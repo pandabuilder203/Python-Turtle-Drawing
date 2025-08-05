@@ -1,0 +1,10 @@
+Mini Games Checklist
+
+
+shape draw 
+- shape picker
+- color picker
+- add complex shapes (hearts, rockets, paw prints, etc)
+- turn on / off turtle
+- turtle picker (turtle, circle, etc)
+- 
